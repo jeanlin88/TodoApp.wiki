@@ -1,6 +1,6 @@
 # TodoApp API
 
-## URL  `/api/v1/todo/items/`
+## URL : `/api/v1/todo/items/`
 * ### Create New Item
 > method  :`POST`  
 > Success :`201 Created`	資料新增成功  
@@ -9,7 +9,7 @@
 > method  :`GET`  
 > Success :`200	Ok`		成功  
 
-## URL  `/api/v1/todo/items/{id}`  
+## URL : `/api/v1/todo/items/{id}`  
 * ### Read Item  
 > method  :`GET`  
 > Success :`200	Ok`		成功  
